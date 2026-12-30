@@ -1,0 +1,15 @@
+# Unused giant raw archive files (web-optimized .jpg/.png are tracked)
+images/tomorrow-cover.png
+images/bioerosion-cover.png
+images/bioerosion-cover-full.webp
+images/ccalbum-logo.png
+images/*.webp
+images/yt-tomorrow-mv*.jpg
+
+# Phase 0 style exploration previews
+preview-*.html
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
